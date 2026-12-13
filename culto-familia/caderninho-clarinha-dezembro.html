@@ -33,7 +33,7 @@
   .colorhead h2 { font-size: 26pt; margin: 10px 0 0; }
   .colorhead p { margin: 2px 0 0; font-size: 12pt; color: #555; }
   .art { flex: 1; display: flex; align-items: center; justify-content: center; }
-  .art svg { width: 100%; height: 100%; }
+  .art { min-height: 0; } .art svg { height: 100%; width: auto; max-width: 100%; }
   .lines { flex: 1; background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 11mm, #bbb 11mm, #bbb 11.3mm); }
   .two { display: flex; gap: 12px; flex: 1; }
   .two > div { flex: 1; display: flex; flex-direction: column; }
@@ -63,6 +63,17 @@
   .dot { width: 14px; height: 14px; border-radius: 50%; background: #2b2b2b; flex: none; }
   .match .ic { display: flex; align-items: center; gap: 10px; }
   .match .ic svg { width: 26mm; height: 22mm; }
+  .life { margin-top: 8px; border: 3px solid #2b2b2b; border-radius: 20px; padding: 10px 16px; font-size: 12.5pt; line-height: 1.45; }
+  .life h3 { margin: 0 0 4px; font-size: 15pt; }
+  .life p { margin: 0 0 6px; }
+  .life .m { font-family: 'Fredoka'; font-weight: 600; }
+  .checks { display: flex; gap: 10px; margin-top: 6px; font-family: 'Fredoka'; font-size: 11.5pt; }
+  .checks span { border: 2.5px solid #2b2b2b; border-radius: 8px; padding: 2px 8px; }
+  .wl { display: inline-block; border-bottom: 2.5px solid #2b2b2b; }
+  .ws { border-collapse: collapse; margin: 6mm auto 0; }
+  .ws td { width: 12.5mm; height: 12.5mm; border: 1.5px solid #999; text-align: center; font-family: 'Fredoka'; font-size: 17pt; font-weight: 600; }
+  .wlist { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px 10px; margin-top: 6mm; font-family: 'Fredoka'; font-size: 13pt; }
+  .wlist div::before { content: '☐ '; }
 </style>
 </head>
 <body>
@@ -106,7 +117,13 @@
     <p>“Olhe para o céu e conte as estrelas, se puder.” (Gênesis 15:5)</p>
   </div>
   <div class="art" id="art-abraao"></div>
-  <div class="ask" style="font-size:14pt; text-align:center"><b>Conte as estrelas do desenho!</b> Eu contei <span style="display:inline-block;border-bottom:2.5px solid #2b2b2b;width:30mm"></span> estrelas.</div>
+  <div class="ask" style="font-size:13pt; text-align:center; margin-top:4px"><b>Conte as estrelas do desenho!</b> Eu contei <span style="display:inline-block;border-bottom:2.5px solid #2b2b2b;width:30mm"></span> estrelas.</div>
+  <div class="life">
+    <h3>🌱 Na vida real</h3>
+    <p>Quando Adão e Eva erraram, eles <b>se esconderam</b> e <b>colocaram a culpa nos outros</b>: Adão culpou Eva, e Eva culpou a serpente (Gênesis 3:12-13). Mesmo assim, Deus não desistiu deles! Como Deus nos ama, a gente <b>não precisa se esconder nem dar desculpa</b>. Dá para dizer: “Fui eu. Me desculpa.”</p>
+    <p class="m">🎯 Missão da semana: quando eu errar, em vez de culpar alguém, vou dizer “fui eu, me desculpa”. (Papai e mamãe também!) Pinte o dia em que você conseguiu:</p>
+    <div class="checks"><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span><span>Seg</span><span>Ter</span></div>
+  </div>
 </section>
 
 <!-- CULTO 2 -->
@@ -149,6 +166,12 @@
     <p>“Mas tu, Belém… de ti virá aquele que será o líder.” (Miqueias 5:2)</p>
   </div>
   <div class="art" id="art-belem"></div>
+  <div class="life">
+    <h3>🌱 Na vida real</h3>
+    <p>Deus esperou centenas de anos, mas <b>cumpriu cada promessa</b>. E eu? Quando digo “já vou”, “depois eu faço” ou “prometo”, eu cumpro? Quem é filho de Deus aprende a ser <b>de palavra</b>, igual ao Pai. E quando o rei Davi errou, ele não se escondeu: disse “eu pequei” e pediu perdão (2 Samuel 12:13).</p>
+    <p class="m">🎯 Missão da semana: uma promessa pequena que eu vou cumprir todo dia, sem ninguém precisar lembrar: <span class="wl" style="width:70mm"></span></p>
+    <div class="checks"><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span><span>Seg</span><span>Ter</span></div>
+  </div>
 </section>
 
 <!-- CULTO 3 -->
@@ -181,6 +204,21 @@
     <p>“Glória a Deus nas alturas, e paz na terra!” (Lucas 2:14)</p>
   </div>
   <div class="art" id="art-manjedoura"></div>
+  <div class="life">
+    <h3>🌱 Na vida real</h3>
+    <p>Jesus fez a parte mais difícil: <b>nos salvou</b>. A gente não precisa conquistar o amor de Deus, porque <b>já somos filhos</b>! E filho amado cuida da casa do Pai <b>com alegria, não por obrigação</b>. Deus nos criou para fazer coisas boas (Efésios 2:10).</p>
+    <p class="m">🎯 Minha responsabilidade em casa em 2027 vai ser: <span class="wl" style="width:80mm"></span></p>
+    <p class="m" style="margin:0">Eu faço porque sou filha de Deus, não porque alguém mandou. 💗</p>
+  </div>
+</section>
+
+<!-- CAÇA-PALAVRAS -->
+<section class="page">
+  <div class="band c4"><span class="num">🔍 Caça-palavras da Promessa</span><span class="date">Para fazer em qualquer dia</span></div>
+  <p style="font-size:12.5pt; margin:10px 0 0">Encontre as 12 palavras da história de dezembro. Elas estão na horizontal (→) e na vertical (↓). Marque cada uma que achar!</p>
+  <table class="ws" id="ws"></table>
+  <div class="wlist" id="wlist"></div>
+  <div class="ask" style="margin-top:8mm; font-size:12.5pt"><b>Desafio:</b> escolha 3 palavras e explique para o papai ou a mamãe o que cada uma tem a ver com o Natal.</div>
 </section>
 
 <!-- RECORTES: LINHA DO TEMPO -->
@@ -295,6 +333,34 @@ document.getElementById('cuts').innerHTML = cards.map(([t, r, art], i) =>
 document.getElementById('stickers').innerHTML = [['16/12', 'Culto 1'], ['23/12', 'Culto 2'], ['30/12', 'Culto 3']].map(([d, c]) =>
   `<div class="stk">${svg('0 0 100 80', star(50, 42, 34)).replace('<svg', '<svg style="width:40%"')}<div class="big">Eu fui<br>ao culto!</div><div class="sm">${c} · ${d}</div></div>`).join('');
 document.getElementById('badge-heart').innerHTML = svg('0 0 100 70', heart(50, 38, 26)).replace('<svg', '<svg style="width:22mm"');
+
+// CAÇA-PALAVRAS
+(() => {
+  const words = ['PROMESSA','ABRAAO','DAVI','BELEM','ESTRELA','JESUS','SALVADOR','PROFETA','CRUZ','FILHA','PERDAO','MARIA'];
+  const N = 12; let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  let g;
+  for (let tries = 0; tries < 500; tries++) {
+    g = Array.from({ length: N }, () => Array(N).fill(''));
+    let ok = true;
+    for (const w of words) {
+      let placed = false;
+      for (let t = 0; t < 300 && !placed; t++) {
+        const dir = rnd() < .5 ? [0, 1] : [1, 0];
+        const r = Math.floor(rnd() * (N - dir[0] * (w.length - 1)));
+        const c = Math.floor(rnd() * (N - dir[1] * (w.length - 1)));
+        let fits = true;
+        for (let i = 0; i < w.length; i++) { const x = g[r + dir[0] * i][c + dir[1] * i]; if (x && x !== w[i]) { fits = false; break; } }
+        if (fits) { for (let i = 0; i < w.length; i++) g[r + dir[0] * i][c + dir[1] * i] = w[i]; placed = true; }
+      }
+      if (!placed) { ok = false; break; }
+    }
+    if (ok) break;
+  }
+  const L = 'ABCDEFGHIJLMNOPRSTUV';
+  document.getElementById('ws').innerHTML = g.map(row => '<tr>' + row.map(ch => `<td>${ch || L[Math.floor(rnd() * L.length)]}</td>`).join('') + '</tr>').join('');
+  const nice = { ABRAAO: 'ABRAÃO', BELEM: 'BELÉM', PERDAO: 'PERDÃO' };
+  document.getElementById('wlist').innerHTML = words.map(w => `<div>${nice[w] || w}</div>`).join('');
+})();
 </script>
 </body>
 </html>
