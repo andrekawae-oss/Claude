@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>A Grande Promessa de Deus — Caderninho da Clarinha</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Nunito', sans-serif; color: #2b2b2b; }
+  .page { width: 210mm; height: 297mm; padding: 14mm 14mm 12mm; position: relative; overflow: hidden; page-break-after: always; display: flex; flex-direction: column; }
+  .page:last-child { page-break-after: auto; }
+  h1, h2, h3, .f { font-family: 'Fredoka', sans-serif; }
+  .band { border-radius: 18px; padding: 10px 18px; display: flex; align-items: center; justify-content: space-between; }
+  .band .num { font-family: 'Fredoka'; font-weight: 700; font-size: 15pt; }
+  .band .date { font-family: 'Fredoka'; font-weight: 600; font-size: 12pt; background: #fff; border-radius: 999px; padding: 3px 14px; }
+  .c1 { background: #FFE9A8; } .c2 { background: #CFE8FF; } .c3 { background: #FFD6DF; } .c4 { background: #D9F2D0; }
+  h2.title { font-size: 30pt; margin: 14px 0 2px; line-height: 1.05; }
+  .reading { font-size: 11pt; color: #666; margin-bottom: 12px; }
+  .story { border: 3px solid #2b2b2b; border-radius: 20px; padding: 14px 18px; font-size: 13.5pt; line-height: 1.5; }
+  .story p { margin: 0 0 8px; } .story p:last-child { margin: 0; }
+  .story b { font-family: 'Fredoka'; font-weight: 600; }
+  .verse { margin-top: 14px; border: 3px dashed #2b2b2b; border-radius: 20px; padding: 12px 18px 14px; text-align: center; }
+  .verse .lbl { font-family: 'Fredoka'; font-weight: 600; font-size: 11pt; letter-spacing: .5px; text-transform: uppercase; }
+  .verse .txt { font-family: 'Fredoka'; font-size: 19pt; font-weight: 500; line-height: 1.25; margin: 6px 0 4px; }
+  .verse .ref { font-size: 11pt; font-weight: 800; }
+  .act { margin-top: 14px; flex: 1; border: 3px solid #2b2b2b; border-radius: 20px; padding: 12px 18px; display: flex; flex-direction: column; }
+  .act h3 { margin: 0 0 6px; font-size: 16pt; }
+  .act .hint { font-size: 11.5pt; color: #555; margin-bottom: 6px; }
+  .ask { margin-top: 10px; font-size: 12pt; background: #F4F4F4; border-radius: 14px; padding: 8px 14px; }
+  .ask b { font-family: 'Fredoka'; }
+  .colorhead { text-align: center; }
+  .colorhead h2 { font-size: 26pt; margin: 10px 0 0; }
+  .colorhead p { margin: 2px 0 0; font-size: 12pt; color: #555; }
+  .art { flex: 1; display: flex; align-items: center; justify-content: center; }
+  .art svg { width: 100%; height: 100%; }
+  .lines { flex: 1; background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 11mm, #bbb 11mm, #bbb 11.3mm); }
+  .two { display: flex; gap: 12px; flex: 1; }
+  .two > div { flex: 1; display: flex; flex-direction: column; }
+  /* recortes */
+  .cuts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7mm; margin-top: 10px; }
+  .card { border: 2.5px dashed #2b2b2b; border-radius: 14px; padding: 6px 6px 8px; text-align: center; height: 52mm; display: flex; flex-direction: column; align-items: center; }
+  .card .n { font-family: 'Fredoka'; font-weight: 700; font-size: 11pt; width: 26px; height: 26px; border-radius: 50%; border: 2.5px solid #2b2b2b; display: flex; align-items: center; justify-content: center; align-self: flex-start; }
+  .card svg { width: 100%; flex: 1; }
+  .card .t { font-family: 'Fredoka'; font-weight: 600; font-size: 12pt; line-height: 1.1; }
+  .card .r { font-size: 9pt; color: #555; margin-top: 2px; }
+  .sched { font-size: 11.5pt; margin-top: 6px; }
+  .sched span { display: inline-block; border-radius: 999px; padding: 2px 10px; margin-right: 6px; font-weight: 800; }
+  .stickers { display: grid; grid-template-columns: repeat(3, 40mm); justify-content: space-around; margin-top: 6px; }
+  .stk { border: 2.5px dashed #2b2b2b; border-radius: 50%; aspect-ratio: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-family: 'Fredoka'; }
+  .stk .big { font-size: 13pt; font-weight: 600; line-height: 1.1; }
+  .stk .sm { font-size: 10pt; margin-top: 4px; }
+  .badge { margin: 6mm auto 0; width: 120mm; border: 2.5px dashed #2b2b2b; border-radius: 22px; padding: 10px; text-align: center; }
+  .badge .big { font-family: 'Fredoka'; font-size: 24pt; font-weight: 700; }
+  .scissor { font-size: 11pt; color: #555; }
+  .cover h1 { font-size: 44pt; text-align: center; margin: 6mm 0 0; line-height: 1; }
+  .cover .sub { text-align: center; font-family: 'Fredoka'; font-size: 15pt; margin-top: 8px; }
+  .owner { margin: 8mm auto 0; width: 150mm; border: 3px solid #2b2b2b; border-radius: 20px; padding: 10px 18px; font-family: 'Fredoka'; font-size: 18pt; }
+  .owner .ln { display: inline-block; border-bottom: 2.5px solid #2b2b2b; width: 95mm; margin-left: 6px; }
+  .match { display: flex; justify-content: space-between; align-items: stretch; flex: 1; margin-top: 4px; }
+  .match .col { display: flex; flex-direction: column; justify-content: space-around; }
+  .match .clue { font-family: 'Fredoka'; font-size: 14pt; font-weight: 500; display: flex; align-items: center; gap: 10px; }
+  .dot { width: 14px; height: 14px; border-radius: 50%; background: #2b2b2b; flex: none; }
+  .match .ic { display: flex; align-items: center; gap: 10px; }
+  .match .ic svg { width: 26mm; height: 22mm; }
+</style>
+</head>
+<body>
+
+<!-- CAPA -->
+<section class="page cover">
+  <div class="band c4" style="justify-content:center"><span class="num">Culto em família · Dezembro 2026</span></div>
+  <h1>A Grande<br>Promessa de Deus</h1>
+  <div class="sub">De Gênesis ao Natal · Meu caderninho de culto</div>
+  <div class="art" id="art-cover"></div>
+  <div class="owner">Este caderninho é da:<span class="ln"></span></div>
+</section>
+
+<!-- CULTO 1 -->
+<section class="page">
+  <div class="band c1"><span class="num">⭐ Culto 1 · A promessa é feita</span><span class="date">Quarta, 16/12</span></div>
+  <h2 class="title">Deus fez uma promessa</h2>
+  <div class="reading">Leitura da família: Gênesis 3:8-15 e Gênesis 12:1-3</div>
+  <div class="story">
+    <p>No começo, <b>Deus criou tudo</b>: o céu, o mar, os bichos, as flores… e as pessoas! E tudo era muito bom.</p>
+    <p>Mas Adão e Eva <b>desobedeceram</b> a Deus, e o pecado entrou no mundo. Eles ficaram longe de Deus. Deus ficou triste, mas <b>não desistiu deles</b>! Ali mesmo, Ele fez uma <b>promessa</b>: um dia ia mandar alguém para vencer o mal.</p>
+    <p>Muitos anos depois, Deus chamou um homem chamado <b>Abraão</b> e disse: “Olhe para o céu e conte as estrelas. Assim vai ser a sua família!” E por meio dela <b>todas as famílias do mundo</b> seriam abençoadas. A nossa também!</p>
+  </div>
+  <div class="verse">
+    <div class="lbl">💛 Versículo para guardar no coração</div>
+    <div class="txt">“Por meio de você todos os povos da terra serão abençoados.”</div>
+    <div class="ref">Gênesis 12:3</div>
+  </div>
+  <div class="act">
+    <h3>✏️ Desenhe a sua família aqui!</h3>
+    <div class="hint">Vocês também fazem parte da promessa de Deus para Abraão.</div>
+    <div style="flex:1"></div>
+    <div class="ask"><b>Pergunta para conversar:</b> Por que Deus não desistiu de nós, mesmo depois da desobediência?</div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="band c1"><span class="num">⭐ Culto 1 · Para pintar</span><span class="date">Quarta, 16/12</span></div>
+  <div class="colorhead">
+    <h2>Abraão olha as estrelas</h2>
+    <p>“Olhe para o céu e conte as estrelas, se puder.” (Gênesis 15:5)</p>
+  </div>
+  <div class="art" id="art-abraao"></div>
+  <div class="ask" style="font-size:14pt; text-align:center"><b>Conte as estrelas do desenho!</b> Eu contei <span style="display:inline-block;border-bottom:2.5px solid #2b2b2b;width:30mm"></span> estrelas.</div>
+</section>
+
+<!-- CULTO 2 -->
+<section class="page">
+  <div class="band c2"><span class="num">📜 Culto 2 · A promessa é anunciada</span><span class="date">Quarta, 23/12</span></div>
+  <h2 class="title">Deus deu as pistas</h2>
+  <div class="reading">Leitura da família: Isaías 9:2-7 e Miqueias 5:2</div>
+  <div class="story">
+    <p>A família de Abraão cresceu, cresceu… e virou um povo enorme! Depois, Deus escolheu um menino pastor para ser rei: <b>Davi</b>. E prometeu que da família de Davi viria um <b>Rei que reinaria para sempre</b>.</p>
+    <p>Deus mandou mensageiros, os <b>profetas</b>, para contar <b>pistas</b> sobre esse Rei Salvador. Ele ia nascer em <b>Belém</b>, ia ser da <b>família de Davi</b> e uma <b>estrela</b> ia brilhar!</p>
+    <p>Depois o povo esperou… e esperou… <b>400 anos!</b> Esperar é difícil. Mas Deus <b>sempre cumpre</b> o que promete.</p>
+  </div>
+  <div class="verse">
+    <div class="lbl">💙 Versículo para guardar no coração</div>
+    <div class="txt">“Porque um menino nos nasceu, um filho nos foi dado.”</div>
+    <div class="ref">Isaías 9:6</div>
+  </div>
+  <div class="act">
+    <h3>🔎 Ligue cada pista ao seu desenho</h3>
+    <div class="match">
+      <div class="col">
+        <div class="clue">Ele vai nascer em Belém <span class="dot"></span></div>
+        <div class="clue">Ele vai ser da família do rei Davi <span class="dot"></span></div>
+        <div class="clue">Uma estrela vai brilhar <span class="dot"></span></div>
+      </div>
+      <div class="col">
+        <div class="ic"><span class="dot"></span><span id="ic-crown"></span></div>
+        <div class="ic"><span class="dot"></span><span id="ic-star"></span></div>
+        <div class="ic"><span class="dot"></span><span id="ic-house"></span></div>
+      </div>
+    </div>
+    <div class="ask"><b>Pergunta para conversar:</b> Como é esperar muito tempo por uma coisa boa?</div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="band c2"><span class="num">📜 Culto 2 · Para pintar</span><span class="date">Quarta, 23/12</span></div>
+  <div class="colorhead">
+    <h2>A estrela sobre Belém</h2>
+    <p>“Mas tu, Belém… de ti virá aquele que será o líder.” (Miqueias 5:2)</p>
+  </div>
+  <div class="art" id="art-belem"></div>
+</section>
+
+<!-- CULTO 3 -->
+<section class="page">
+  <div class="band c3"><span class="num">🎄 Culto 3 · A promessa é cumprida</span><span class="date">Quarta, 30/12</span></div>
+  <h2 class="title">A promessa chegou!</h2>
+  <div class="reading">Leitura da família: Lucas 2:8-14 e Gálatas 4:4-7</div>
+  <div class="story">
+    <p>Numa noite em <b>Belém</b>, Maria e José não acharam lugar para dormir. O bebê <b>Jesus</b> nasceu e foi deitado numa <b>manjedoura</b>, o cocho onde os animais comem.</p>
+    <p>Anjos apareceram para os pastores e cantaram: “<b>Hoje nasceu o Salvador!</b>” Era a promessa que Deus tinha feito lá no comecinho da Bíblia!</p>
+    <p>Jesus cresceu, ensinou sobre o amor de Deus, <b>morreu na cruz</b> pelos nossos pecados e <b>ressuscitou</b>! Quem acredita n’Ele vira <b>filho de Deus</b>. E você é <b>filha de Deus</b>, Clarinha! 💗</p>
+  </div>
+  <div class="verse">
+    <div class="lbl">💗 Versículo para guardar no coração</div>
+    <div class="txt">“Hoje, na cidade de Davi, lhes nasceu o Salvador, que é Cristo, o Senhor.”</div>
+    <div class="ref">Lucas 2:11</div>
+  </div>
+  <div class="act" style="padding-bottom:10px">
+    <div class="two">
+      <div><h3>🙏 Obrigada, Deus, por 2026!</h3><div class="hint">Escreva ou desenhe:</div><div class="lines"></div></div>
+      <div><h3>✨ Meu pedido para 2027</h3><div class="hint">Escreva ou desenhe:</div><div class="lines"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="band c3"><span class="num">🎄 Culto 3 · Para pintar</span><span class="date">Quarta, 30/12</span></div>
+  <div class="colorhead">
+    <h2>Jesus nasceu!</h2>
+    <p>“Glória a Deus nas alturas, e paz na terra!” (Lucas 2:14)</p>
+  </div>
+  <div class="art" id="art-manjedoura"></div>
+</section>
+
+<!-- RECORTES: LINHA DO TEMPO -->
+<section class="page">
+  <div class="band c4"><span class="num">✂️ Recorte e cole · A linha do tempo da Promessa</span></div>
+  <p style="font-size:12.5pt; margin:10px 0 0">Pinte, recorte e cole no seu caderno, <b>um pedacinho da história em cada culto</b>. No fim de dezembro, você vai ter a Bíblia inteira numa linha só, de Gênesis até o Natal!</p>
+  <div class="sched">
+    <span class="c1">Culto 1: cartões 1, 2 e 3</span><span class="c2">Culto 2: cartões 4 e 5</span><span class="c3">Culto 3: cartões 6, 7 e 8</span>
+  </div>
+  <div class="cuts" id="cuts"></div>
+  <h3 class="f" style="margin:5mm 0 0; font-size:16pt">⭐ Meus selos do culto</h3>
+  <p style="font-size:12pt; margin:2px 0 0">Depois de cada culto, pinte e cole um selo no seu caderno ou na sua agenda. Você participou!</p>
+  <div class="stickers" id="stickers"></div>
+  <div class="badge">
+    <div id="badge-heart"></div>
+    <div class="big">Eu sou filha de Deus!</div>
+    <div style="font-size:12pt">“Assim, você já não é escrava, mas filha.” (Gálatas 4:7)</div>
+  </div>
+  <div class="scissor" style="margin-top:8px; text-align:center">✂︎ Recorte na linha pontilhada</div>
+</section>
+
+<script>
+const S = 'stroke="#2b2b2b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#fff"';
+function starPts(cx, cy, r, ri = r * 0.45, n = 5) {
+  const p = [];
+  for (let i = 0; i < n * 2; i++) {
+    const a = -Math.PI / 2 + i * Math.PI / n, rr = i % 2 ? ri : r;
+    p.push((cx + rr * Math.cos(a)).toFixed(1) + ',' + (cy + rr * Math.sin(a)).toFixed(1));
+  }
+  return p.join(' ');
+}
+const star = (cx, cy, r, sw = 3) => `<polygon points="${starPts(cx, cy, r)}" ${S.replace('stroke-width="3"', `stroke-width="${sw}"`)}/>`;
+const heart = (cx, cy, s) => `<path d="M${cx} ${cy + s * .9} C ${cx - s * 1.6} ${cy - s * .1}, ${cx - s * .8} ${cy - s * 1.2}, ${cx} ${cy - s * .45} C ${cx + s * .8} ${cy - s * 1.2}, ${cx + s * 1.6} ${cy - s * .1}, ${cx} ${cy + s * .9} Z" ${S}/>`;
+const house = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" ${S}/><polygon points="${x - 6},${y} ${x + w / 2},${y - h * .55} ${x + w + 6},${y}" ${S}/><rect x="${x + w * .38}" y="${y + h * .45}" width="${w * .24}" height="${h * .55}" ${S}/><rect x="${x + w * .1}" y="${y + h * .18}" width="${w * .18}" height="${w * .18}" ${S}/>`;
+const crown = (x, y, w) => { const h = w * .6; return `<polygon points="${x},${y + h} ${x},${y + h * .2} ${x + w * .25},${y + h * .55} ${x + w * .5},${y} ${x + w * .75},${y + h * .55} ${x + w},${y + h * .2} ${x + w},${y + h}" ${S}/><rect x="${x}" y="${y + h}" width="${w}" height="${h * .3}" ${S}/><circle cx="${x + w * .5}" cy="${y + h * .7}" r="${w * .07}" ${S}/>`; };
+const rays = (cx, cy, r1, r2, n = 8) => { let s = ''; for (let i = 0; i < n; i++) { const a = i * 2 * Math.PI / n + Math.PI / n; s += `<line x1="${cx + r1 * Math.cos(a)}" y1="${cy + r1 * Math.sin(a)}" x2="${cx + r2 * Math.cos(a)}" y2="${cy + r2 * Math.sin(a)}" ${S}/>`; } return s; };
+const manger = (cx, by, w) => {
+  const h = w * .38;
+  return `<line x1="${cx - w * .42}" y1="${by - h}" x2="${cx + w * .25}" y2="${by}" ${S}/><line x1="${cx + w * .42}" y1="${by - h}" x2="${cx - w * .25}" y2="${by}" ${S}/>` +
+    `<polygon points="${cx - w / 2},${by - h * 1.6} ${cx + w / 2},${by - h * 1.6} ${cx + w * .38},${by - h * .9} ${cx - w * .38},${by - h * .9}" ${S}/>` +
+    Array.from({ length: 7 }, (_, i) => { const x = cx - w * .42 + i * w * .14; return `<line x1="${x}" y1="${by - h * 1.6}" x2="${x + (i % 2 ? 10 : -10)}" y2="${by - h * 1.95}" ${S}/>`; }).join('') +
+    `<ellipse cx="${cx + w * .04}" cy="${by - h * 1.85}" rx="${w * .3}" ry="${h * .38}" ${S}/>` +
+    `<circle cx="${cx - w * .3}" cy="${by - h * 1.95}" r="${h * .34}" ${S}/>` +
+    `<path d="M${cx - w * .37} ${by - h * 1.95} q ${h * .07} ${h * .08} ${h * .14} 0 M${cx - w * .26} ${by - h * 1.95} q ${h * .07} ${h * .08} ${h * .14} 0" ${S} fill="none"/>` +
+    `<path d="M${cx - w * .3 - h * .38} ${by - h * 2.05} a ${h * .4} ${h * .42} 0 0 1 ${h * .76} 0" ${S} fill="none"/>` +
+    `<path d="M${cx - w * .1} ${by - h * 2.1} q ${w * .12} ${h * .25} ${w * .1} ${h * .5} M${cx + w * .1} ${by - h * 2.15} q ${w * .1} ${h * .25} ${w * .08} ${h * .55}" ${S} fill="none"/>`;
+};
+const svg = (vb, inner) => `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">${inner}</svg>`;
+
+// CAPA
+document.getElementById('art-cover').innerHTML = svg('0 0 600 580',
+  rays(300, 140, 95, 150, 12) + star(300, 140, 90, 4) +
+  manger(300, 560, 340) +
+  star(80, 70, 22) + star(520, 60, 26) + star(110, 260, 16) + star(500, 250, 18) + heart(70, 400, 22) + heart(535, 400, 22));
+
+// ABRAÃO
+(() => {
+  let s = `<path d="M30 300 a 30 30 0 1 0 40 -42 a 24 24 0 1 1 -40 42 Z" ${S}/>`; // lua
+  const st = [[150, 70, 20], [250, 40, 14], [340, 95, 22], [460, 55, 18], [560, 110, 14], [90, 160, 14], [200, 170, 18], [420, 170, 14], [520, 210, 22], [300, 220, 12], [140, 260, 12], [600, 300, 16]];
+  st.forEach(([x, y, r]) => s += star(x, y, r));
+  s += `<path d="M0 520 Q 150 400 330 470 T 660 430 L 660 680 L 0 680 Z" ${S}/>`;
+  // tenda
+  s += `<polygon points="360,610 470,450 580,610" ${S}/><polygon points="455,610 470,520 485,610" ${S}/><line x1="470" y1="450" x2="470" y2="425" ${S}/>`;
+  // Abraão
+  s += `<circle cx="220" cy="455" r="28" ${S}/><polygon points="220,483 170,620 270,620" ${S}/>`;
+  s += `<path d="M196 470 q 24 40 48 0" ${S}/>`;
+  s += `<line x1="300" y1="455" x2="305" y2="625" ${S}/><line x1="232" y1="520" x2="302" y2="500" ${S}/>`;
+  document.getElementById('art-abraao').innerHTML = svg('0 0 660 680', s);
+})();
+
+// BELÉM
+(() => {
+  let s = rays(330, 110, 70, 125, 12) + star(330, 110, 64, 4);
+  s += star(100, 90, 16) + star(560, 80, 18) + star(160, 220, 12) + star(520, 210, 14);
+  s += `<path d="M0 470 Q 160 380 330 430 T 660 400 L 660 680 L 0 680 Z" ${S}/>`;
+  s += house(60, 520, 120, 100) + house(240, 470, 150, 140) + house(450, 530, 120, 95);
+  s += `<path d="M330 175 L 315 380" stroke="#2b2b2b" stroke-width="3" stroke-dasharray="10 12" fill="none"/>`;
+  document.getElementById('art-belem').innerHTML = svg('0 0 660 680', s);
+})();
+
+// MANJEDOURA
+(() => {
+  let s = rays(330, 100, 62, 110, 12) + star(330, 100, 56, 4);
+  s += star(110, 80, 16) + star(560, 90, 18) + heart(120, 250, 26) + heart(545, 260, 26);
+  // estábulo
+  s += `<polygon points="80,330 330,210 580,330" ${S}/><rect x="110" y="330" width="440" height="310" ${S}/>`;
+  s += `<line x1="110" y1="400" x2="550" y2="400" ${S}/>`;
+  s += manger(330, 620, 330);
+  document.getElementById('art-manjedoura').innerHTML = svg('0 0 660 680', s);
+})();
+
+// ÍCONES DO "LIGUE"
+document.getElementById('ic-crown').innerHTML = svg('0 0 120 100', crown(15, 15, 90));
+document.getElementById('ic-star').innerHTML = svg('0 0 120 100', star(60, 52, 42));
+document.getElementById('ic-house').innerHTML = svg('0 0 120 100', house(30, 45, 60, 50));
+
+// CARTÕES DA LINHA DO TEMPO
+const cards = [
+  ['Deus cria tudo', 'Gênesis 1', `<circle cx="60" cy="45" r="20" ${S}/>` + rays(60, 45, 26, 38, 8) + `<path d="M10 100 Q 60 80 110 100" ${S} fill="none"/>`],
+  ['A desobediência e a primeira promessa', 'Gênesis 3:15', `<circle cx="60" cy="62" r="32" ${S}/><path d="M60 30 q 2 -14 10 -20" ${S} fill="none"/><path d="M62 24 q 18 -12 28 2 q -16 8 -28 -2 Z" ${S}/>`],
+  ['Abraão e as estrelas', 'Gênesis 12 e 15', star(35, 35, 18) + star(85, 30, 14) + star(65, 70, 20) + star(25, 85, 10) + star(100, 80, 10)],
+  ['O rei Davi', '2 Samuel 7', crown(20, 20, 80)],
+  ['Os profetas contam as pistas', 'Isaías e Miqueias', `<rect x="25" y="20" width="70" height="78" rx="6" ${S}/><path d="M18 20 a 8 8 0 0 1 16 0 M86 98 a 8 8 0 0 0 16 0" ${S} fill="none"/><line x1="38" y1="42" x2="82" y2="42" ${S}/><line x1="38" y1="58" x2="82" y2="58" ${S}/><line x1="38" y1="74" x2="70" y2="74" ${S}/>`],
+  ['Jesus nasce em Belém', 'Lucas 2', star(60, 32, 22) + manger(60, 112, 90)],
+  ['Jesus morre na cruz e ressuscita', 'Lucas 23 e 24', `<path d="M50 15 h20 v28 h24 v20 h-24 v50 h-20 v-50 h-24 v-20 h24 Z" ${S}/>`],
+  ['Deus faz tudo novo', 'Apocalipse 21', heart(60, 62, 34) + star(20, 25, 10) + star(100, 25, 10)],
+];
+document.getElementById('cuts').innerHTML = cards.map(([t, r, art], i) =>
+  `<div class="card"><div class="n">${i + 1}</div>${svg('0 0 120 115', art)}<div class="t">${t}</div><div class="r">${r}</div></div>`).join('');
+
+// SELOS
+document.getElementById('stickers').innerHTML = [['16/12', 'Culto 1'], ['23/12', 'Culto 2'], ['30/12', 'Culto 3']].map(([d, c]) =>
+  `<div class="stk">${svg('0 0 100 80', star(50, 42, 34)).replace('<svg', '<svg style="width:40%"')}<div class="big">Eu fui<br>ao culto!</div><div class="sm">${c} · ${d}</div></div>`).join('');
+document.getElementById('badge-heart').innerHTML = svg('0 0 100 70', heart(50, 38, 26)).replace('<svg', '<svg style="width:22mm"');
+</script>
+</body>
+</html>
